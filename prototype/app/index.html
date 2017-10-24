@@ -10,6 +10,10 @@
   	<title>Transit Center</title>
     <link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,400i" rel="stylesheet">
   	<link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- stylesheet for d3 plot -->
+    <link rel="stylesheet" href="assets/css/d3Style.css">
+
   </head>
   <body>
   
@@ -67,7 +71,7 @@
 
   		  <!-- Card of content -->
   		  <div class="card" data-target="#modalChart" data-toggle="modal">
-    			<div class="card--inner">
+    			<div class="card--inner" id="">
             <!-- Content of cards needs to fall inside
             of the .card-list > li -->
     			  <ul class="card--list">
@@ -85,16 +89,8 @@
   		  <!-- Card of content -->
   		  <div class="card" data-target="#modalChart" data-toggle="modal">
     			<div class="card--inner">
-    			  <ul class="card--list">
-    				<li class="card--title">Card Title</li>
-    				<li>List item 1 maybe description</li>
-    				<li>Some more descriptive text</li>
-            <li>
-              <ul class="card--list">
-                <li><img src="http://via.placeholder.com/350x150" alt=""></li>
-              </ul>
-            </li>
-    			  </ul>
+            <!-- TODO: figure out the modal functionality here -->
+            <div id="timeSeries"></div>
     			</div>
   		  </div>
         <!-- Card of content -->
@@ -172,9 +168,9 @@
         </a>
       </div>
       <div class="modal-split">
-        <div class="modal-container--inner">
+        <div class="modal-container--inner", id="timeSeries">
           <!-- Chart -->
-          DYNAMICALLY INPUT CHART HERE
+          <!-- DYNAMICALLY INPUT CHART HERE -->
           <!-- Chart -->
         </div>
       </div>
@@ -190,6 +186,13 @@
   <script src="assets/js/selective.js"></script>
   <script src="assets/js/vendor/util.js"></script>
   <script src="assets/js/vendor/modal.js"></script>
-	<script src="assets/js/main.js"></script>
+
+  <script src="http://libs.cartocdn.com/cartodb.js/v3/3.15/cartodb.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
+  <script src="http://d3js.org/d3.v3.min.js"></script>
+
+  <script src="assets/js/carto-sql.js"></script>
+  <script src="assets/js/time-series.js"></script>
+  <script src="assets/js/main.js"></script>
   </body>
 </html>
